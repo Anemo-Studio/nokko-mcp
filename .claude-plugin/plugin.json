@@ -1,0 +1,8 @@
+{
+  "name": "nokko",
+  "version": "0.1.0",
+  "description": "Read and update your nokko projects: find tasks, read boards, add, update and complete tasks, log time. Works on the Markdown folder nokko has open, entirely on your Mac.",
+  "author": { "name": "nokko", "url": "https://nokko.dev" },
+  "homepage": "https://nokko.dev",
+  "keywords": ["projects", "tasks", "markdown", "obsidian", "time tracking"]
+}

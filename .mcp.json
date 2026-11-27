@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nokko": {
+      "command": "npx",
+      "args": ["-y", "nokko-mcp"],
+      "env": { "NOKKO_VAULT": "${NOKKO_VAULT}" }
+    }
+  }
+}

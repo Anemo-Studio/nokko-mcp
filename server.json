@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.nokko/nokko",
+  "description": "Read and update nokko projects: find tasks, edit boards, complete work and log time on your Mac.",
+  "repository": {
+    "url": "https://github.com/Anemo-Studio/nokko-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://nokko.dev",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "nokko-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "NOKKO_VAULT",
+          "description": "The workspace folder nokko has open",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "filepath"
+        },
+        {
+          "name": "NOKKO_READ_ONLY",
+          "description": "Set to 1 to offer only the reading tools",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string",
+          "choices": ["1"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "nokko-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for nokko: lets Claude, Cursor and other AI apps read and update the Markdown projects nokko keeps on your Mac.",
+  "mcpName": "dev.nokko/nokko",
+  "bin": { "nokko-mcp": "bin/nokko-mcp.js" },
+  "files": ["bin/"],
+  "os": ["darwin"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "nokko", "tasks", "projects", "markdown", "obsidian"],
+  "homepage": "https://nokko.dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "nokko": {
+    "downloadURL": "https://github.com/Anemo-Studio/nokko-mcp/releases/download/v{version}/nokko-mcp-{version}-macos.zip",
+    "sha256": "58533ba8c57d9c84c2d308a88e3e544b2607a4bff8a88349d31fa3f06f7e725b"
+  }
+}
