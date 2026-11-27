@@ -20,7 +20,7 @@ Free. macOS 26 or later, Apple silicon or Intel. Signed and notarized by Apple.
 ## Install
 
 ```bash
-brew install anemo-studio/tap/nokko-mcp
+brew install --cask anemo-studio/tap/nokko-mcp
 ```
 
 Or skip installing and let your MCP app run it with `npx -y nokko-mcp` (Node 18+).

@@ -1,0 +1,16 @@
+nokko-mcp
+Copyright (c) 2026 ANEMO STUDIJA, MB. All rights reserved.
+
+You may download, install and use the nokko-mcp binaries, free of charge, on any number
+of computers, with any nokko workspace. You may redistribute them unmodified.
+
+You may not modify, reverse engineer or resell the binaries, or present them as your own.
+
+The files in this repository other than the binaries (README, plugin manifest, format
+guide, launcher script, formula and registry entry) may be copied and adapted freely.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR ITS USE. Keep a backup of your workspace.
